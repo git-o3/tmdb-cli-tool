@@ -1,0 +1,23 @@
+{
+  "name": "tmdb-cli-tool",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bin": {
+    "tmdb-app": "./src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.16.0",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "dotenv": "^17.4.2",
+    "ora": "^9.4.0"
+  }
+}
